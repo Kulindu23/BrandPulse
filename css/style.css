@@ -784,7 +784,7 @@ a {
 
 .services-section {
   background: radial-gradient(ellipse at 78% 48%, #10366b 0%, #0a2449 34%, #071a36 72%);
-  
+
   color: #f4f8ff;
 }
 
@@ -1486,7 +1486,7 @@ a {
 .avatar-orbit {
   position: absolute;
   inset: 8px;
-  
+
   border-radius: 50%;
 }
 
@@ -1560,23 +1560,25 @@ a {
 }
 
 .contact-section {
-  background: #f3f7fc;
+  background: radial-gradient(ellipse at 78% 48%, #10366b 0%, #0a2449 34%, #071a36 72%);
   padding: 95px 0;
+  border-top: 1px solid rgba(255, 255, 255, .06);
 }
 
 .contact-panel {
   padding: 55px;
   border-radius: 19px;
-  background: radial-gradient(ellipse at 10% 0%, #153e72, #071a36 70%);
-  box-shadow: 0 25px 65px rgba(7, 26, 54, .13);
+  background: linear-gradient(145deg, rgba(20, 56, 104, .78), rgba(8, 27, 56, .9));
+  border: 1px solid rgba(130, 190, 255, .26);
+  box-shadow: 0 28px 75px rgba(0, 0, 0, .38), inset 0 1px rgba(255, 255, 255, .1);
 }
 
 .contact-panel .section-kicker {
-  color: #64bfff;
+  color: #65bfff;
 }
 
 .contact-copy {
-  color: #b1c4dd;
+  color: #cdddf0;
   line-height: 1.8;
   font-size: .9rem;
   max-width: 420px;
@@ -1586,43 +1588,66 @@ a {
   display: flex;
   gap: 13px;
   align-items: center;
-  color: #c2d3e8;
+  color: #dce8f8;
   font-size: .8rem;
   line-height: 1.6;
   margin-top: 22px;
 }
 
 .contact-detail i {
-  color: #53bdff;
+  color: #5cc9ff;
   font-size: 1.2rem;
 }
 
 .contact-form {
   padding: 30px;
   border-radius: 13px;
-  background: white;
+  border: 1px solid rgba(164, 199, 240, .28);
+  background: rgba(7, 24, 51, .92);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .28), inset 0 1px rgba(255, 255, 255, .06);
 }
 
 .contact-form .form-label {
-  color: #344761;
+  color: #d8e6f7;
   font-size: .75rem;
   font-weight: 700;
 }
 
 .contact-form .form-control,
 .contact-form .form-select {
-  border-color: #e1e8f0;
+  border-color: rgba(164, 199, 240, .3);
   border-radius: 7px;
   padding: 12px 13px;
-  color: #1d2d44;
+  background-color: rgba(12, 42, 82, .88);
+  color: #ffffff;
   font-size: .83rem;
   box-shadow: none;
 }
 
+.contact-form .form-select {
+  background-image: none;
+  padding-right: 13px;
+}
+
+.contact-form .form-select option {
+  background: #0b2347;
+  color: #ffffff;
+}
+
+.contact-form .form-select option[disabled] {
+  color: #9ab5d8;
+}
+
+.contact-form .form-control::placeholder {
+  color: #9ab5d8;
+}
+
 .contact-form .form-control:focus,
 .contact-form .form-select:focus {
-  border-color: #2588ef;
-  box-shadow: 0 0 0 3px rgba(37, 136, 239, .1);
+  border-color: #65bfff;
+  background-color: rgba(14, 49, 95, .95);
+  color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(101, 191, 255, .2);
 }
 
 .contact-form textarea {
@@ -1635,14 +1660,14 @@ a {
 }
 
 .form-note {
-  color: #8996a8;
+  color: #a9c2e2;
   font-size: .67rem;
   line-height: 1.6;
   margin-top: 11px;
 }
 
 .form-note code {
-  color: #146fdc;
+  color: #76c3ff;
 }
 
 .form-feedback {
@@ -1650,8 +1675,9 @@ a {
   margin-top: 13px;
   padding: 11px 13px;
   border-radius: 7px;
-  background: #e9f5ff;
-  color: #145a9e;
+  border: 1px solid rgba(101, 191, 255, .35);
+  background: rgba(16, 54, 107, .85);
+  color: #e6f2ff;
   font-size: .78rem;
 }
 
@@ -1661,33 +1687,29 @@ a {
   color: #9db1cc;
 }
 
-.footer-brand img {
-  width: 205px;
+.footer-brand {
+  display: flex;
+  align-items: center;
   height: 60px;
+  width: 255px;
+  max-width: 100%;
+  overflow: hidden;
+  filter: drop-shadow(0 2px 8px rgba(36, 168, 255, .24));
+}
+
+.footer-brand img {
+  width: 337px;
+  max-width: none;
+  height: 182px;
+  margin-left: -45px;
+  margin-top: 4px;
   object-fit: contain;
-  object-position: left center;
+  filter: brightness(1.18) contrast(1.07);
 }
 
 .footer p {
   margin: 8px 0 0;
   font-size: .8rem;
-}
-
-.footer-links {
-  display: flex;
-  justify-content: flex-end;
-  flex-wrap: wrap;
-  gap: 15px 24px;
-}
-
-.footer-links a {
-  color: #a9bad1;
-  font-size: .78rem;
-  transition: color .2s;
-}
-
-.footer-links a:hover {
-  color: white;
 }
 
 .footer-bottom {
@@ -1701,10 +1723,6 @@ a {
   border-top: 1px solid rgba(255, 255, 255, .1);
   color: #7188a7;
   font-size: .7rem;
-}
-
-.footer-bottom a {
-  color: #6bbcff;
 }
 
 .back-to-top {
@@ -1945,10 +1963,6 @@ a {
 
   .contact-form {
     padding: 22px 17px;
-  }
-
-  .footer-links {
-    justify-content: flex-start;
   }
 
   .footer-bottom {

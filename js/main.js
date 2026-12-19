@@ -47,13 +47,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Package CTA pre-selects the relevant contact form option.
   const serviceSelect = document.getElementById("service");
+  const packageSelect = document.getElementById("package");
+  const messageInput = document.getElementById("message");
+  let lastAutoMessage = "";
   document.querySelectorAll("[data-package]").forEach(button => {
     button.addEventListener("click", () => {
       const packageName = button.getAttribute("data-package");
       if (serviceSelect) serviceSelect.value = "Monthly Package";
-      const message = document.getElementById("message");
-      if (message && !message.value.trim()) {
-        message.value = `I'm interested in the ${packageName}. Please share more details.`;
+      if (packageSelect && packageName) packageSelect.value = packageName;
+      if (messageInput && (!messageInput.value.trim() || messageInput.value === lastAutoMessage)) {
+        lastAutoMessage = `I'm interested in the ${packageName}. Please share more details.`;
+        messageInput.value = lastAutoMessage;
       }
     });
   });
@@ -76,7 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const data = new FormData(form);
       const subject = encodeURIComponent(`Brand Pulse website enquiry — ${data.get("name")}`);
       const body = encodeURIComponent(
-        `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nBusiness: ${data.get("business") || "Not provided"}\nService: ${data.get("service")}\n\nProject details:\n${data.get("message")}`
+        `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nBusiness: ${data.get("business") || "Not provided"}\nService: ${data.get("service")}\nInterested package: ${data.get("package") || "Not selected"}\n\nProject details:\n${data.get("message")}`
       );
       window.location.href = `mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
       feedback.style.display = "block";
