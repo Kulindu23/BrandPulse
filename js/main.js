@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // Contact form: create an email draft. Replace the placeholder address below.
-  const BUSINESS_EMAIL = "your-business-email@example.com"; // TODO: replace before publishing
+  const BUSINESS_EMAIL = "kulindus.86@gmail.com"; // Temporary email — replace before publishing
   const form = document.getElementById("contactForm");
   const feedback = document.getElementById("formFeedback");
   if (form) {

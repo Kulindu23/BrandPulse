@@ -482,7 +482,7 @@ a {
 }
 
 .section-padding {
-  padding: 105px 0;
+  padding: 75px 0;
 }
 
 .section-title {
@@ -1037,10 +1037,9 @@ a {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 13px 27px;
-  margin-top: 30px;
+  gap: 13px 83px;
   padding-top: 28px;
-  border-top: 1px solid rgba(255, 255, 255, .12);
+
 }
 
 .growth-outcomes div {
@@ -1416,7 +1415,6 @@ a {
   background: #071a36;
   color: white;
   position: relative;
-  overflow: hidden;
 }
 
 .team-section:after {
@@ -1560,15 +1558,14 @@ a {
 }
 
 .contact-section {
-  background: radial-gradient(ellipse at 78% 48%, #10366b 0%, #0a2449 34%, #071a36 72%);
+  background: #071a36;
   padding: 95px 0;
-  border-top: 1px solid rgba(255, 255, 255, .06);
 }
 
 .contact-panel {
   padding: 55px;
   border-radius: 19px;
-  background: linear-gradient(145deg, rgba(20, 56, 104, .78), rgba(8, 27, 56, .9));
+  background: linear-gradient(145deg, rgb(11 40 80 / 78%), rgb(13 25 43 / 90%));
   border: 1px solid rgba(130, 190, 255, .26);
   box-shadow: 0 28px 75px rgba(0, 0, 0, .38), inset 0 1px rgba(255, 255, 255, .1);
 }
@@ -1597,6 +1594,15 @@ a {
 .contact-detail i {
   color: #5cc9ff;
   font-size: 1.2rem;
+}
+
+.contact-detail a {
+  color: inherit;
+  transition: color .2s ease;
+}
+
+.contact-detail a:hover {
+  color: #ffffff;
 }
 
 .contact-form {
